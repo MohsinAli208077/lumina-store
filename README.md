@@ -117,4 +117,4 @@ The project is deployed on Vercel. `vercel.json` sets the install command, and t
 
 ## License
 
-© 2026 Mohsin Ali (MOHSIN MOHX). All rights reserved.
+© 2026 Mohsin Ali (MOHSIN MOHX). Released under the [MIT License](LICENSE).
